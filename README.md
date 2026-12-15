@@ -10,9 +10,10 @@ QwenPaw 2.3.0+ (plugin SDK 1.2). Pick whichever fits:
 
 - **AgentScope Plugin Marketplace** — open QwenPaw → Settings → Plugin
   Manager → Marketplace, search for "Image Edit", install.
-- **From this repository** — download or build `dist/image-edit-1.0.0.zip`
+- **From this repository** — grab the
+  [v1.0.0 release archive](https://github.com/rezian33/qwenpaw-plugin-image-edit/releases/download/v1.0.0/image-edit-1.0.0.zip)
   (the zip holds a single `image-edit/` folder), then Plugin Manager →
-  Install → local ZIP, or install from the URL of the archive.
+  Install → local ZIP, or paste the archive URL.
 - **Manual** — copy this folder to `plugins/tool/image-edit/` in a QwenPaw
   source checkout.
 
